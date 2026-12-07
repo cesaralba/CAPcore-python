@@ -4,11 +4,14 @@ lxml>=6.1.0
 requests>=2.33.0
 MechanicalSoup>=1.4.0
 python-dateutil>=2.9.0.post0
-PyYAML>=6.0.2
+PyYAML>=6.0.3
+
+###
+urllib3>=2.6.3
+soupsieve>=2.8.3
 setuptools>=84.2.1
 build==1.6.1
 
 ###
 certifi>=2026.11.20
 charset-normalizer>=3.5.3
-urllib3>=2.6.2
